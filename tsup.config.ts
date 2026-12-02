@@ -2,8 +2,8 @@ import { defineConfig } from "tsup";
 
 export default defineConfig({
   entry: ["src/server.ts"],
-  format: ["esm"],
-  target: "node22",
+  format: ["esm", "cjs"],
+  target: "esnext",
   outDir: "dist",
   clean: true,
   bundle: true,
