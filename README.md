@@ -135,7 +135,3 @@ Own bookings, newest first, each with nested `event: { id, title, date, location
 ### 10. `PATCH /bookings/:id/cancel`
 
 `404` not found → `403` not yours → `409` already cancelled → `400` event already started → status `cancelled` and seats restored.
-
-## 🎤 Interview Video
-
-Questions answered: _(pick 2, e.g. JWT Authentication Flow, SQL Injection & Parameterized Queries)_ — link above.
